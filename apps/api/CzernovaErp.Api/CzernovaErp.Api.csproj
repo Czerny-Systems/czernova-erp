@@ -18,6 +18,9 @@
     <PackageTags>erp;manufacturing;mrp;inventory;production;quality;aspnetcore;czerny-systems</PackageTags>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+    <!-- Required: Microsoft.NET.Sdk.Web defaults IsPackable to false, which
+         makes dotnet pack succeed silently while producing no .nupkg. -->
+    <IsPackable>true</IsPackable>
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
