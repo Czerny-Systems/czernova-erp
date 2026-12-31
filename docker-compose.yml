@@ -1,0 +1,28 @@
+# Czernova ERP - reference Compose topology (evaluation / small deployments)
+# Web console on http://localhost:8082, API on http://localhost:5080/api/v1/health
+services:
+  api:
+    build:
+      context: ./apps/api
+      dockerfile: CzernovaErp.Api/Dockerfile
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ASPNETCORE_URLS: http://+:5080
+      # ConnectionStrings__Default: set via environment or secret manager, never commit secrets
+    ports:
+      - "5080:5080"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5080/api/v1/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+  web:
+    build:
+      context: ./apps/web
+      dockerfile: Dockerfile
+      args:
+        VITE_API_BASE: http://localhost:5080
+    depends_on:
+      - api
+    ports:
+      - "8082:80"

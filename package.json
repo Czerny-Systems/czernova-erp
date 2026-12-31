@@ -1,0 +1,19 @@
+{
+  "name": "czernova-erp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Czernova ERP - manufacturing ERP by Czerny Systems (https://www.czernysystems.com)",
+  "license": "MIT",
+  "scripts": {
+    "dev:web": "npm --prefix apps/web run dev",
+    "build:web": "npm --prefix apps/web run build",
+    "test:web": "npm --prefix apps/web test",
+    "dev:api": "dotnet run --project apps/api/CzernovaErp.Api",
+    "build:api": "dotnet build apps/api/CzernovaErp.sln",
+    "test:api": "dotnet test apps/api/CzernovaErp.sln",
+    "build": "npm run build:web",
+    "test": "npm run test:web",
+    "docker:up": "docker compose up --build",
+    "docker:down": "docker compose down"
+  }
+}

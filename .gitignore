@@ -1,0 +1,25 @@
+# Dependencies and build output
+node_modules/
+dist/
+bin/
+obj/
+out/
+coverage/
+
+# Environment and secrets - never commit
+.env
+.env.*
+!.env.example
+*.pfx
+*.key
+*.pem
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+tmp/
