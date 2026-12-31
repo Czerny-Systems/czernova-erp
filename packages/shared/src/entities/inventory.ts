@@ -1,8 +1,8 @@
 /**
  * Inventory entity contracts: items, stock, locations, lots, counts.
  */
-import type { ItemType, Uom } from "../enums";
-import type { Audited, ID, ISODate } from "../primitives";
+import type { ItemType, Uom } from "../enums.js";
+import type { Audited, ID, ISODate } from "../primitives.js";
 
 export interface Item extends Audited {
   sku: string;

@@ -1,8 +1,8 @@
 /**
  * Asset and maintenance contracts.
  */
-import type { Priority } from "../enums";
-import type { Audited, ISODate } from "../primitives";
+import type { Priority } from "../enums.js";
+import type { Audited, ISODate } from "../primitives.js";
 
 export interface Asset extends Audited {
   code: string;

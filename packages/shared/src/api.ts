@@ -1,7 +1,7 @@
 /**
  * API envelope, error, paging and search contracts.
  */
-import type { ID, ISODate } from "./primitives";
+import type { ID, ISODate } from "./primitives.js";
 
 export interface DashboardKpis {
   inventoryValue: number;

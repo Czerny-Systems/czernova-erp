@@ -1,7 +1,7 @@
 /**
  * Quality contracts: inspections, NCRs, CAPAs, SPC points.
  */
-import type { Audited, ISODate } from "../primitives";
+import type { Audited, ISODate } from "../primitives.js";
 
 export interface Inspection extends Audited {
   code: string;

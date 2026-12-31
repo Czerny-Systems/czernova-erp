@@ -1,8 +1,8 @@
 /**
  * Engineering contracts: ECRs, ECOs, controlled documents.
  */
-import type { Priority } from "../enums";
-import type { Audited, ISODate } from "../primitives";
+import type { Priority } from "../enums.js";
+import type { Audited, ISODate } from "../primitives.js";
 
 export interface Ecr extends Audited {
   code: string;

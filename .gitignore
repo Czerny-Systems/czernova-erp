@@ -23,3 +23,8 @@ Thumbs.db
 # Logs and temp
 *.log
 tmp/
+
+# Release artifacts - packed locally, published to GitHub Packages, never committed
+release-artifacts/
+*.tgz
+*.nupkg

@@ -6,8 +6,23 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>CzernovaErp.Api</RootNamespace>
     <AssemblyName>CzernovaErp.Api</AssemblyName>
+    <Version>1.0.0</Version>
+    <PackageId>CzernySystems.CzernovaErp.Api</PackageId>
+    <Authors>Czerny Systems</Authors>
+    <Company>Czerny Systems</Company>
+    <Description>Czernova ERP API: ASP.NET Core (.NET 8) manufacturing ERP backend by Czerny Systems - inventory, BOM, MRP, production, shop floor, quality, purchasing, sales, warehouse, finance, HR, maintenance, engineering change, CRM, reports and administration under /api/v1.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://www.czernysystems.com</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Czerny-Systems/czernova-erp</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>erp;manufacturing;mrp;inventory;production;quality;aspnetcore;czerny-systems</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="../../../README.md" Pack="true" PackagePath="\" Link="README.md" />
   </ItemGroup>
 </Project>

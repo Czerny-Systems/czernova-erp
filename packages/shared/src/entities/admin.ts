@@ -1,7 +1,7 @@
 /**
  * System contracts: users, roles, audit, notifications, approvals.
  */
-import type { Audited, ISODate } from "../primitives";
+import type { Audited, ISODate } from "../primitives.js";
 
 export interface UserAccount extends Audited {
   code: string;

@@ -1,14 +1,14 @@
 /**
  * Barrel for entity contracts, grouped by domain.
  */
-export * from "./inventory";
-export * from "./manufacturing";
-export * from "./quality";
-export * from "./purchasing";
-export * from "./sales";
-export * from "./finance";
-export * from "./people";
-export * from "./assets";
-export * from "./engineering";
-export * from "./crm";
-export * from "./admin";
+export * from "./inventory.js";
+export * from "./manufacturing.js";
+export * from "./quality.js";
+export * from "./purchasing.js";
+export * from "./sales.js";
+export * from "./finance.js";
+export * from "./people.js";
+export * from "./assets.js";
+export * from "./engineering.js";
+export * from "./crm.js";
+export * from "./admin.js";

@@ -1,12 +1,55 @@
 {
-  "main": "src/index.ts",
-  "name": "@czernova-erp/shared",
-  "private": true,
+  "name": "@czerny-systems/czernova-shared",
+  "version": "1.0.0",
+  "description": "Shared TypeScript contracts for Czernova ERP by Czerny Systems: entity shapes, enums, API envelopes and /api/v1 routes.",
+  "license": "MIT",
+  "author": "Czerny Systems (https://www.czernysystems.com)",
+  "homepage": "https://www.czernysystems.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Czerny-Systems/czernova-erp.git",
+    "directory": "packages/shared"
+  },
+  "bugs": {
+    "url": "https://github.com/Czerny-Systems/czernova-erp/issues"
+  },
+  "keywords": [
+    "erp",
+    "manufacturing",
+    "czernova",
+    "typescript",
+    "contracts"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com",
+    "access": "public"
+  },
   "scripts": {
     "build": "tsc -p tsconfig.json",
+    "prepack": "npm run build",
     "test": "vitest run"
   },
-  "type": "module",
-  "types": "src/index.ts",
-  "version": "0.1.0"
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.3",
+    "vitest": "^2.0.0"
+  }
 }

@@ -1,7 +1,7 @@
 /**
  * CRM contracts: leads, opportunities, activities.
  */
-import type { Audited, ISODate } from "../primitives";
+import type { Audited, ISODate } from "../primitives.js";
 
 export interface Lead extends Audited {
   code: string;

@@ -1,7 +1,7 @@
 /**
  * Finance contracts: GL accounts, journal, AP/AR, invoices.
  */
-import type { Audited, ISODate } from "../primitives";
+import type { Audited, ISODate } from "../primitives.js";
 
 export interface GlAccount extends Audited {
   code: string;

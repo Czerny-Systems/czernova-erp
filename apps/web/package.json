@@ -23,5 +23,5 @@
     "format:check": "prettier --check \"src/**/*.{ts,tsx,css}\" index.html vite.config.ts"
   },
   "type": "module",
-  "version": "0.1.0"
+  "version": "1.0.0"
 }

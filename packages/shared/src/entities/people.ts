@@ -1,7 +1,7 @@
 /**
  * People contracts: employees, attendance, skills.
  */
-import type { Audited, ISODate } from "../primitives";
+import type { Audited, ISODate } from "../primitives.js";
 
 export interface Employee extends Audited {
   code: string;

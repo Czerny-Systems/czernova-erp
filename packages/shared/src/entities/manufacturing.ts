@@ -1,8 +1,8 @@
 /**
  * Manufacturing contracts: BOMs, MRP, work centers/orders, routings, OEE.
  */
-import type { Priority, Uom } from "../enums";
-import type { Audited, ISODate } from "../primitives";
+import type { Priority, Uom } from "../enums.js";
+import type { Audited, ISODate } from "../primitives.js";
 
 export interface BomLine {
   itemSku: string;

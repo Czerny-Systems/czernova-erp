@@ -1,7 +1,7 @@
 /**
  * Purchasing contracts: suppliers, RFQs, purchase orders.
  */
-import type { Audited, ISODate } from "../primitives";
+import type { Audited, ISODate } from "../primitives.js";
 
 export interface Supplier extends Audited {
   code: string;

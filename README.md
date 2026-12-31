@@ -6,7 +6,7 @@
 
 > **Demo honesty:** the demo company (Apex Fabrication Works), its plants, people, suppliers, customers, and every figure derived from them are sample and labelled in the UI. Czernova ERP is not certified for regulated production; operator validation is required before any regulated use. See [Honesty and Scope](#97-demo-and-simulation-labelling).
 
-**Measured scale (2026-12-31, counted by `scripts/measure.py`):** 281 source/docs files · 19,708 lines (C# 5,062 · TypeScript/TSX 7,357 · Markdown 3,142 · CSS 611 · Python 761) · 122 API routes under `/api/v1` · 42 routed frontend views · 177 frontend tests passing · 108 backend xUnit test methods (117 cases) written, awaiting first `dotnet test` run · 19 desktop module screenshots · 103-item table of contents below.
+**Measured scale (2026-12-31, counted by `scripts/measure.py`):** 285 source/docs files · 20,592 lines (C# 5,062 · TypeScript/TSX 7,357 · Markdown 3,750 · CSS 611 · Python 761) · 122 API routes under `/api/v1` · 42 routed frontend views · 177 frontend tests passing · 108 backend xUnit test methods (117 cases) written, awaiting first `dotnet test` run · 19 desktop module screenshots · 103-item table of contents below.
 
 ## Table of contents
 
@@ -133,6 +133,10 @@
 83. [Docker images](#83-docker-images)
 84. [Reverse proxy and TLS](#84-reverse-proxy-and-tls)
 85. [Release checklist](#85-release-checklist)
+
+### Releases and Packages
+
+- [Releases and Packages](#releases-and-packages) (unnumbered; the numbered table of contents stays at 103 items)
 
 ### Security
 
@@ -1347,6 +1351,53 @@ Terminate TLS at the proxy, forward `/api/` to the API service, serve the consol
 ### 85. Release checklist
 
 Tests green, migrations reviewed, seed/demo mode off for production, secrets rotated from any shared defaults, backups verified by a restore, audit log reviewed after first login, and the honesty notes re-read before anyone calls it production.
+
+## Releases and Packages
+
+Current release: **Czernova ERP v1.0.0** (tag `v1.0.0`, 2026-12-31). Release notes live in [RELEASE-v1.0.0.md](RELEASE-v1.0.0.md), and the full history is in [CHANGELOG.md](CHANGELOG.md).
+
+- Releases: https://github.com/Czerny-Systems/czernova-erp/releases
+- Packages: https://github.com/orgs/Czerny-Systems/packages
+- Built by [Czerny Systems](https://www.czernysystems.com). Canonical link: https://www.czernysystems.com
+
+### Packages
+
+| Package | Registry | Version | What it is |
+|---|---|---|---|
+| `@czerny-systems/czernova-shared` | GitHub Packages (npm) | 1.0.0 | Shared TypeScript contracts: entity shapes, enums, API envelopes, and the `/api/v1` route table, compiled ESM with type declarations |
+| `CzernySystems.CzernovaErp.Api` | GitHub Packages (NuGet) | 1.0.0 | The ASP.NET Core (.NET 8) manufacturing ERP API |
+
+Install the npm package (GitHub Packages requires authentication even for public packages; use a token with `read:packages` and never commit it):
+
+```ini
+# .npmrc
+@czerny-systems:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
+```
+
+```bash
+npm install @czerny-systems/czernova-shared@1.0.0
+```
+
+Install the NuGet package (add the GitHub Packages source once, with your GitHub username and a token with `read:packages`):
+
+```bash
+dotnet nuget add source https://nuget.pkg.github.com/Czerny-Systems/index.json --name github-czerny-systems --username YOUR_GITHUB_USERNAME --password YOUR_GITHUB_TOKEN --store-password-in-clear-text
+dotnet add package CzernySystems.CzernovaErp.Api --version 1.0.0
+```
+
+Pack either package locally from a clone:
+
+```bash
+cd packages/shared && npm install && npm run build && npm pack
+dotnet pack apps/api/CzernovaErp.Api/CzernovaErp.Api.csproj --configuration Release --output release-artifacts
+```
+
+### Release automation and its activation status
+
+Two workflow files ship in this repository: `.github/workflows/release.yml` (frontend test/build, `dotnet build`/`test`/`pack`, artifacts attached to the GitHub release) and `.github/workflows/publish-packages.yml` (npm and NuGet publication to GitHub Packages with `GITHUB_TOKEN` and `packages: write` permission), both triggered by a `v*` tag or a published release.
+
+Honest activation note: the source snapshot tooling used to publish this repository cannot write `.github/workflows/*` files (the GitHub App behind it does not hold the workflows permission), so the workflow files may not be present on GitHub yet even though they are in the source tree. Until a maintainer with workflow permission commits them (or uploads them through the GitHub web editor), releases and packages are published manually following `RELEASE-v1.0.0.md`; no automation is claimed to be running before that step is verified on GitHub. The same applies to the `v1.0.0` tag and GitHub release itself, which are created from the releases page linked above.
 
 ## Security
 
