@@ -48,7 +48,7 @@ export function AppShell() {
         />
         <main className="content">{renderRoute(path, params)}</main>
         <footer className="footer">
-          {PRODUCT_NAME} demo — fictional data for {DEMO_COMPANY}. Not certified for regulated
+          {PRODUCT_NAME} demo — demo data for {DEMO_COMPANY}. Not certified for regulated
           production; operator validation required. <a href={COMPANY_URL}>{COMPANY_URL}</a>
         </footer>
       </div>

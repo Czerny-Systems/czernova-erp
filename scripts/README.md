@@ -8,7 +8,7 @@ found via `CHROME_PATH`, the Playwright browser cache, or PATH). Python
 scripts need Pillow; the MP4 step needs `ffmpeg`.
 
 All demo imagery is real captures of the running app, labelled demo /
-fictional (demo company: Apex Fabrication Works). Nothing is generated
+sample (demo company: Apex Fabrication Works). Nothing is generated
 app imagery.
 
 ## Integration sequence (run from repo root, after frontend build)

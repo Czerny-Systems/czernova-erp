@@ -1,6 +1,6 @@
 // ============================================================================
 // Purpose: Seeded in-memory store for the labelled demo. Deterministic
-//          fictional data (Apex Fabrication Works). Production replaces this
+//          demo data (Apex Fabrication Works). Production replaces this
 //          with PostgreSQL behind IErpStore; see Configuration/ProductOptions.
 // Product: Czernova ERP by Czerny Systems (https://www.czernysystems.com)
 // ============================================================================

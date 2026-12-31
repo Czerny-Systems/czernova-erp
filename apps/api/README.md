@@ -7,7 +7,7 @@ Domain/ Data/ Dtos/ Validation/ Middleware/ Configuration/`. All routes are
 versioned under `/api/v1` with RFC 7807 problem-details errors.
 
 > **Demo / simulation.** The seeded company (Apex Fabrication Works, Derry and
-> Nashua plants) and every record are fictional and labelled as demo data.
+> Nashua plants) and every record is sample data, labelled as demo data.
 > KPIs are computed from that seed data. This build is **not certified for
 > regulated production use**; operator validation is required. Production
 > deployment additionally requires real OIDC/JWT authentication (the demo

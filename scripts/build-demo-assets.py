@@ -4,7 +4,7 @@
 # from the REAL browser captures made by scripts/capture-screenshots.mjs.
 # Nothing here generates app imagery: the browser frame, aurora backdrop,
 # headlines and captions are composited AROUND unaltered captures (resized /
-# re-encoded only), and every asset labels the data as demo / fictional.
+# re-encoded only), and every asset labels the data as demo / sample.
 #
 # Outputs:
 #   docs/screenshots/<slug>.svg  refreshed text wrappers (JPEG-embedded) so
@@ -39,8 +39,8 @@ DEFAULT_SHOTS = os.path.join(ROOT, "docs", "screenshots")  # capture in/out dir
 DEFAULT_DEMO = os.path.join(ROOT, "docs", "demo")          # demo output dir
 PRODUCT_NAME = "Czernova ERP"                              # decided product name
 PRODUCT_BYLINE = "Manufacturing ERP by Czerny Systems"     # hero tagline
-DEMO_COMPANY = "Apex Fabrication Works (fictional)"        # seed demo company
-DEMO_LABEL = "Demo data · fictional company"               # honesty label everywhere
+DEMO_COMPANY = "Apex Fabrication Works (sample)"        # seed demo company
+DEMO_LABEL = "Demo data · sample company"               # honesty label everywhere
 FONT_STACK = "-apple-system,'Segoe UI',Roboto,'DejaVu Sans',sans-serif"  # SVG text
 FONT_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"       # PIL bold
 FONT_REGULAR = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"         # PIL regular

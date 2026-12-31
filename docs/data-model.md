@@ -32,7 +32,7 @@ erDiagram
 
 | Entity | Module | Key fields | Notes |
 |---|---|---|---|
-| Plant | Admin | id, name | Demo: Derry Plant, Nashua Plant (fictional company) |
+| Plant | Admin | id, name | Demo: Derry Plant, Nashua Plant (demo company) |
 | Item | Inventory | sku, description, type, uom, cost, reorder point | Raw, WIP, finished |
 | Location | Inventory | plant, code, type | Stocking, receiving, quarantine, shipping |
 | Stock position | Inventory | item, location, lot, on-hand, allocated | Available = on-hand - allocated - quarantine |
@@ -58,4 +58,4 @@ erDiagram
 - Money is USD in demo data, stored as decimal, never float.
 - Quantities carry a unit of measure (EA, LB, FT, GAL, HR, BOX in demo data).
 - Statuses come from the module vocabulary in the module guides; transitions are server-validated.
-- Seed data is deterministic and fictional; see the README demo section.
+- Seed data is deterministic and sample; see the README demo section.

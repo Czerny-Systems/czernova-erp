@@ -9,6 +9,6 @@
 - [ADR 0007: Labelled demo fallback](0007-labelled-demo-fallback.md)
 - [ADR 0008: Black liquid glass design system](0008-black-liquid-glass-design-system.md)
 - [ADR 0009: PostgreSQL as canonical store](0009-postgresql-as-canonical-store.md)
-- [ADR 0010: Deterministic fictional seed data](0010-deterministic-fictional-seed-data.md)
+- [ADR 0010: Deterministic seeded demo dataset data](0010-deterministic-demo-seed-data.md)
 - [ADR 0011: Role-based access with audit](0011-role-based-access-with-audit.md)
 - [ADR 0012: CSV import and export as first-class features](0012-csv-import-and-export-as-first-class-features.md)

@@ -1,5 +1,5 @@
 // ============================================================================
-// Purpose: Deterministic fictional demo seed (Apex Fabrication Works, Derry +
+// Purpose: Deterministic sample demo seed (Apex Fabrication Works, Derry +
 //          Nashua plants, fixed 2026 dates). No real companies or people.
 //          Counts: 40 items, 12 suppliers, 14 customers, 24 employees,
 //          10 work centers, 18 work orders, 16 POs, 15 sales orders,
@@ -191,7 +191,7 @@ public static class SeedData
             {
                 Sku = sku,
                 Name = name,
-                Description = $"{name} (fictional demo item).",
+                Description = $"{name} (sample demo item).",
                 Category = category,
                 Type = type,
                 Uom = uom,
@@ -770,7 +770,7 @@ public static class SeedData
             s.Leads.Add(Stamp(new Lead
             {
                 Name = $"Lead Contact {i + 1}",
-                Company = $"Prospect Manufacturing {i + 1} (fictional)",
+                Company = $"Prospect Manufacturing {i + 1} (sample)",
                 Email = $"lead{i + 1}@example-prospect.test",
                 Source = new[] { "Website", "Trade Show", "Referral", "Cold Outreach" }[i % 4],
                 Status = new[] { "New", "Qualified", "Working", "Converted" }[i % 4],
@@ -860,7 +860,7 @@ public static class SeedData
 
         var settings = new (string Key, string Value, string Description)[]
         {
-            ("company.name", "Apex Fabrication Works", "Demo company name (fictional)"),
+            ("company.name", "Apex Fabrication Works", "Demo company name (sample)"),
             ("company.currency", "USD", "Base currency"),
             ("planning.horizonDays", "90", "MRP horizon"),
             ("inventory.abc.aThresholdPercent", "70", "ABC A-class cumulative threshold"),
@@ -876,7 +876,7 @@ public static class SeedData
         s.Notifications.Add(Stamp(new Notification { Title = "Low stock", Message = "6205 Ball Bearing is below reorder point.", Severity = "Warning", Link = "/inventory" }, "NTF-01"));
         s.Notifications.Add(Stamp(new Notification { Title = "Approval pending", Message = "Purchase order approval is waiting.", Severity = "Info", Link = "/approvals" }, "NTF-02"));
         s.Notifications.Add(Stamp(new Notification { Title = "Maintenance overdue", Message = "Haas VF-2 Mill preventive maintenance is overdue.", Severity = "Critical", Link = "/maintenance" }, "NTF-03"));
-        s.Notifications.Add(Stamp(new Notification { Title = "Demo data", Message = "You are viewing fictional demo data for Apex Fabrication Works.", Severity = "Info", Link = "/help" }, "NTF-04"));
+        s.Notifications.Add(Stamp(new Notification { Title = "Demo data", Message = "You are viewing sample dataset for Apex Fabrication Works.", Severity = "Info", Link = "/help" }, "NTF-04"));
 
         for (var i = 0; i < 6; i++)
         {
@@ -893,6 +893,6 @@ public static class SeedData
             }, $"APR-{i + 1:00}"));
         }
 
-        s.AddAudit("system", "seed", "Database", "demo", "Seeded fictional demo data for Apex Fabrication Works.");
+        s.AddAudit("system", "seed", "Database", "demo", "Seeded sample dataset for Apex Fabrication Works.");
     }
 }

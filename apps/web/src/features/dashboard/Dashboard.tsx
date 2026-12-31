@@ -25,7 +25,7 @@ export function Dashboard() {
     <div className="view">
       <PageHeader
         title="Dashboard"
-        subtitle={`${DEMO_COMPANY} (fictional demo) — every KPI computed from the demo dataset.`}
+        subtitle={`${DEMO_COMPANY} (sample demo) — every KPI computed from the demo dataset.`}
       />
       <div className="kpi-grid">
         <KpiCard

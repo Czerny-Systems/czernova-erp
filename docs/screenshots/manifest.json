@@ -11,9 +11,9 @@
       "demoLabel": true,
       "width": 1680,
       "height": 1050,
-      "pngBytes": 289030,
-      "svgBytes": 173998,
-      "pngSha256": "a836bf3830c96038473f0d921d178a1c301bf089385fecb7f4a9a6574baa5274"
+      "pngBytes": 288997,
+      "svgBytes": 173947,
+      "pngSha256": "dac9a424fa2fa05f44b389070190d1922ebbfabf6e8bcddeed338efe5f81abd3"
     },
     {
       "slug": "inventory",
@@ -23,7 +23,7 @@
       "width": 1680,
       "height": 1050,
       "pngBytes": 283957,
-      "svgBytes": 187790,
+      "svgBytes": 187787,
       "pngSha256": "5adf225ec0a2a6e8b73e4e436fc00fb81182fec464e484742e61fefc0ef0a270"
     },
     {
@@ -33,9 +33,9 @@
       "demoLabel": true,
       "width": 1680,
       "height": 1050,
-      "pngBytes": 247740,
-      "svgBytes": 158064,
-      "pngSha256": "a2f47da7cd4f7ae530fd5789b75a9dd173a4e9cc81f401231a2a5a062325d8ff"
+      "pngBytes": 247705,
+      "svgBytes": 157957,
+      "pngSha256": "f826d8bb49a9fc5aacf9678b6b2b1020ee3e33662ef5ad75382791ac37bbcee0"
     },
     {
       "slug": "mrp",
@@ -44,9 +44,9 @@
       "demoLabel": true,
       "width": 1680,
       "height": 1050,
-      "pngBytes": 291167,
-      "svgBytes": 184472,
-      "pngSha256": "f32a994be065ed240fd33df6d650c616e44214d06e83afbcde4292ea8d0d7aac"
+      "pngBytes": 291142,
+      "svgBytes": 184405,
+      "pngSha256": "0ec00be910ff61614a20192105d8d7a358d8a5fb7650611797682ab2aebb60bb"
     },
     {
       "slug": "schedule",
@@ -56,7 +56,7 @@
       "width": 1680,
       "height": 1050,
       "pngBytes": 257073,
-      "svgBytes": 194261,
+      "svgBytes": 194258,
       "pngSha256": "0e441e406883fb06e298f59f78fac64bcc56240c7c2ae115143ff83fd943d36b"
     },
     {
@@ -67,7 +67,7 @@
       "width": 1680,
       "height": 1050,
       "pngBytes": 268303,
-      "svgBytes": 160778,
+      "svgBytes": 160775,
       "pngSha256": "e095e625b0256325364c3256ace7c51911a53dfd778b92e2b47f45c7cbc6e1c7"
     },
     {
@@ -78,7 +78,7 @@
       "width": 1680,
       "height": 1050,
       "pngBytes": 224205,
-      "svgBytes": 150308,
+      "svgBytes": 150305,
       "pngSha256": "43f21cdff0170a77fa948a91092d7293a9afc6b881f9eb95f18fde834e003659"
     },
     {
@@ -88,9 +88,9 @@
       "demoLabel": true,
       "width": 1680,
       "height": 1050,
-      "pngBytes": 290566,
-      "svgBytes": 183876,
-      "pngSha256": "b2e6027ff3cea333f5840bd024e9109c2e9a35bad38511fa9beac7cfb3530461"
+      "pngBytes": 290549,
+      "svgBytes": 183845,
+      "pngSha256": "30bd45649652e1fa444010358fc638621f503384bb033ca798196f934fde5e8b"
     },
     {
       "slug": "spc",
@@ -100,7 +100,7 @@
       "width": 1680,
       "height": 1050,
       "pngBytes": 245515,
-      "svgBytes": 149456,
+      "svgBytes": 149453,
       "pngSha256": "1265729a822b50b5e97c83a4778a90c98dd088685d5cfe3fb3c9ea50bcbe31cc"
     },
     {
@@ -110,9 +110,9 @@
       "demoLabel": true,
       "width": 1680,
       "height": 1050,
-      "pngBytes": 320452,
-      "svgBytes": 205795,
-      "pngSha256": "d1fcee34cbcd42276096624844dfcf4c956d658bf17e2cb69e62809dc4838cd9"
+      "pngBytes": 320468,
+      "svgBytes": 205760,
+      "pngSha256": "2d3ccc54241f919602687c6853bb6009e2f413b0bf89cdd95c57ec44b9c823cd"
     },
     {
       "slug": "sales-orders",
@@ -122,7 +122,7 @@
       "width": 1680,
       "height": 1050,
       "pngBytes": 258457,
-      "svgBytes": 179861,
+      "svgBytes": 179858,
       "pngSha256": "7c8762b2810d9054c2f5bff141a8600e196ccab8a30841db259cb47ca61d1b3d"
     },
     {
@@ -133,7 +133,7 @@
       "width": 1680,
       "height": 1050,
       "pngBytes": 268950,
-      "svgBytes": 173726,
+      "svgBytes": 173723,
       "pngSha256": "e3a42d6cfc8f9261bf0346769b6ea28d4e51a158d6803ad9273ef81baa0b0d7e"
     },
     {
@@ -144,7 +144,7 @@
       "width": 1680,
       "height": 1050,
       "pngBytes": 218598,
-      "svgBytes": 132588,
+      "svgBytes": 132585,
       "pngSha256": "ba55e3b1bc3077869ceedb585dfd57f589b7da91c14126b09876b91b4f398314"
     },
     {
@@ -155,7 +155,7 @@
       "width": 1680,
       "height": 1050,
       "pngBytes": 212408,
-      "svgBytes": 139774,
+      "svgBytes": 139771,
       "pngSha256": "0bb3c1f11932a8558a2a1fe6e75f3dd999a25585b03186eb9ef93fa9bd71d60f"
     },
     {
@@ -165,9 +165,9 @@
       "demoLabel": true,
       "width": 1680,
       "height": 1050,
-      "pngBytes": 296582,
-      "svgBytes": 194248,
-      "pngSha256": "0192f8ce07fb088e2dfc41ba024545be5182c0636af5b796511eeca261e73a7d"
+      "pngBytes": 296545,
+      "svgBytes": 194041,
+      "pngSha256": "0c953c493363764b5e671c63ce67343537935e5555d403f78484f7c265e00d81"
     },
     {
       "slug": "engineering",
@@ -177,8 +177,8 @@
       "width": 1680,
       "height": 1050,
       "pngBytes": 282123,
-      "svgBytes": 180352,
-      "pngSha256": "4f9ba36a87678202a94a051705308a6435392f5836cfb19491f5c699f109e012"
+      "svgBytes": 180273,
+      "pngSha256": "70d55f7896aaa35b2df0ab9611e81b044cc661692a4ff029902369fbcc5a347d"
     },
     {
       "slug": "crm",
@@ -188,7 +188,7 @@
       "width": 1680,
       "height": 1050,
       "pngBytes": 206420,
-      "svgBytes": 130956,
+      "svgBytes": 130953,
       "pngSha256": "a0fa0f8e3848975c484dc6a3a6dadd732385f953f39731cd320e9a1016185fe6"
     },
     {
@@ -199,7 +199,7 @@
       "width": 1680,
       "height": 1050,
       "pngBytes": 244016,
-      "svgBytes": 157812,
+      "svgBytes": 157809,
       "pngSha256": "f6f0ac13db0c3bf1db58d1cec8a38cecf165a1c130b218fa323d7cadeb165912"
     },
     {
@@ -209,9 +209,9 @@
       "demoLabel": true,
       "width": 1680,
       "height": 1050,
-      "pngBytes": 298876,
-      "svgBytes": 192942,
-      "pngSha256": "52f16a5ae0af2a6ce6b04dbf88f2c94010cb934459cc6eb5eff83b7137db22fd"
+      "pngBytes": 298842,
+      "svgBytes": 192875,
+      "pngSha256": "e820df7e95f1a544d2d15e3681ae747405c00cc69a4f6c868031ccb178a138e5"
     }
   ]
 }

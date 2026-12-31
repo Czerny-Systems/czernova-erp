@@ -32,7 +32,7 @@ export function Settings() {
               <option>USD</option>
             </select>
           </label>
-          <Toggle label="Demo data mode (fictional seed)" value={demo} onChange={setDemo} />
+          <Toggle label="Demo data mode (seeded demo dataset)" value={demo} onChange={setDemo} />
           <Toggle label="Email notifications" value={email} onChange={setEmail} />
           <div>
             <button className="btn primary" onClick={() => notify('Settings saved locally (demo)')}>

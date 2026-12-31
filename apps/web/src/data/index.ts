@@ -1,5 +1,5 @@
 /**
- * Demo seed assembly: every collection for the fictional Apex Fabrication Works, keyed by collection name for the store. Demo data only.
+ * Demo seed assembly: every collection for the sample Apex Fabrication Works, keyed by collection name for the store. Demo data only.
  */
 import type { Row } from '../lib/types';
 import { items } from './items';

@@ -9,7 +9,7 @@ import { employees } from './people';
 export const leads: Row[] = Array.from({ length: 12 }, (_, i) => ({
   id: `lead-${i + 1}`,
   code: `LD-${300 + i}`,
-  company: `Prospect Manufacturing ${i + 1} (fictional)`,
+  company: `Prospect Manufacturing ${i + 1} (sample)`,
   contact: `Contact ${i + 1}`,
   source: ['Website', 'Trade show', 'Referral', 'Outbound'][i % 4],
   status: ['New', 'Qualified', 'Working', 'Converted'][i % 4],

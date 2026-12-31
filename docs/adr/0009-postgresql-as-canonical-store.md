@@ -9,7 +9,7 @@ Transactional integrity, constraints, and reporting need a real relational store
 
 ## Decision
 
-PostgreSQL is the target canonical database; seed data is deterministic and fictional.
+PostgreSQL is the target canonical database; seed data is deterministic and sample.
 
 ## Consequences
 

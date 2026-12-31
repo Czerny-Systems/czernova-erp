@@ -22,7 +22,7 @@ export function Help() {
         />
         <p className="muted">
           Workflow: plan in MRP → release work orders → post on Shop Floor → inspect in Quality →
-          ship from Warehouse → invoice in Finance. Demo data is fictional; changes live only in
+          ship from Warehouse → invoice in Finance. This is sample dataset; changes live only in
           this browser session unless the API is connected.
         </p>
       </GlassCard>

@@ -1,5 +1,5 @@
 /**
- * Customer seed for Apex Fabrication Works (fictional).
+ * Customer seed for Apex Fabrication Works (sample).
  */
 import type { Row } from '../lib/types';
 

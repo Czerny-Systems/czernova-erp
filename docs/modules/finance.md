@@ -26,7 +26,7 @@ Draft, posted, reversed; invoice: draft, issued, part-paid, paid, overdue, void.
 
 - Quantities, money, and dates are validated on the server; the form checks are a courtesy, not the rule.
 - Stock and money movements require a reason where the workflow asks for one, and write audit entries.
-- Demo data is fictional. If the demo badge is showing, you are looking at seeded Apex Fabrication Works data, not a live plant.
+- This is sample dataset. If the demo badge is showing, you are looking at seeded Apex Fabrication Works data, not a live plant.
 - A success toast means the server confirmed. No confirmation, no green.
 
 ## API routes

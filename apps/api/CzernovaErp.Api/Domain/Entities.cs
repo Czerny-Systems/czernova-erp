@@ -2,7 +2,7 @@
 // Purpose: Domain entities for every ERP module. Plain, serializable classes;
 //          the backend (not the client) owns stock/cash/status truth.
 // Product: Czernova ERP by Czerny Systems (https://www.czernysystems.com)
-// Demo data is fictional (Apex Fabrication Works) and labelled as such.
+// Demo data for the sample company (Apex Fabrication Works) and labelled as such.
 // ============================================================================
 
 // ===== Imports =====

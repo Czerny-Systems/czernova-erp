@@ -283,7 +283,7 @@ async function waitForRender(send, cdp, screen) {
 function svgWrapper(slug, jpegBase64, width, height) {
   // Self-contained text SVG embedding a JPEG of the real capture, so the
   // screenshot renders on GitHub even after a text-only push.
-  const title = `Czernova ERP ${slug} — real app capture, demo data (fictional)`;
+  const title = `Czernova ERP ${slug} — real app capture, demo data (sample)`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" ` +
     `viewBox="0 0 ${width} ${height}" role="img"><title>${title}</title>` +
     `<image width="${width}" height="${height}" href="data:image/jpeg;base64,${jpegBase64}"/></svg>\n`;

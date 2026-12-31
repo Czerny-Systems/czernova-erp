@@ -13,7 +13,7 @@ export function Legal() {
           {PRODUCT_NAME} by Czerny Systems — <a href={COMPANY_URL}>{COMPANY_URL}</a>
         </p>
         <p>
-          This is a demonstration with fictional data for {DEMO_COMPANY}. It is not certified for
+          This is a demonstration with demo data for {DEMO_COMPANY}. It is not certified for
           regulated production use; operator validation is required before any real deployment. KPIs
           are computed from the demo dataset, not from real customers. No third-party ERP
           trademarks, UI, or copy are used.

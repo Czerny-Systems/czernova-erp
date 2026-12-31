@@ -4,7 +4,7 @@
 
 ![Czernova ERP dashboard](docs/screenshots/hero.svg)
 
-> **Demo honesty:** the demo company (Apex Fabrication Works), its plants, people, suppliers, customers, and every figure derived from them are fictional and labelled in the UI. Czernova ERP is not certified for regulated production; operator validation is required before any regulated use. See [Honesty and Scope](#97-demo-and-simulation-labelling).
+> **Demo honesty:** the demo company (Apex Fabrication Works), its plants, people, suppliers, customers, and every figure derived from them are sample and labelled in the UI. Czernova ERP is not certified for regulated production; operator validation is required before any regulated use. See [Honesty and Scope](#97-demo-and-simulation-labelling).
 
 **Measured scale (2026-12-31, counted by `scripts/measure.py`):** 281 source/docs files · 19,708 lines (C# 5,062 · TypeScript/TSX 7,357 · Markdown 3,142 · CSS 611 · Python 761) · 122 API routes under `/api/v1` · 42 routed frontend views · 177 frontend tests passing · 108 backend xUnit test methods (117 cases) written, awaiting first `dotnet test` run · 19 desktop module screenshots · 103-item table of contents below.
 
@@ -204,7 +204,7 @@ Czernova ERP is original software. Its interface, data model, demo company, and 
 - It is **not a hosted service**. There is no production tenant, no customer data, and no uptime claim. You run it yourself.
 - It is **not a payroll, tax-filing, or banking product**. Finance covers operational accounting records, not statutory filing.
 - It is **not a replacement for operator judgement**. MRP planned orders, ATP dates, and reorder signals are recommendations a planner reviews, not automatic commitments.
-- Demo figures are **not results**. Every KPI in the demo is computed from fictional seed data for a fictional company.
+- Demo figures are **not results**. Every KPI in the demo is computed from seeded demo dataset data for a demo company.
 
 ### 4. Core principles
 
@@ -214,7 +214,7 @@ Czernova ERP is original software. Its interface, data model, demo company, and 
 4. **Audit everything that matters.** Stock adjustments, approvals, journal postings, and status changes carry who, when, and why.
 5. **Idempotent writes where money or stock moves.** Orders, purchase orders, shipments, and invoices accept an `Idempotency-Key` so a retry cannot double-post.
 6. **Dense, keyboard-first console.** Desktop-first ERP work is scanning and comparing; the design favours information density, tables, and shortcuts over marketing whitespace.
-7. **No invented numbers.** Performance figures in this documentation are labelled targets until measured; demo data is labelled fictional.
+7. **No invented numbers.** Performance figures in this documentation are labelled targets until measured; demo data is labelled as demo data.
 
 ### 5. Product name status
 
@@ -506,7 +506,7 @@ czernova-erp/
 |   |   |-- 0007-labelled-demo-fallback.md
 |   |   |-- 0008-black-liquid-glass-design-system.md
 |   |   |-- 0009-postgresql-as-canonical-store.md
-|   |   |-- 0010-deterministic-fictional-seed-data.md
+|   |   |-- 0010-deterministic-demo-seed-data.md
 |   |   |-- 0011-role-based-access-with-audit.md
 |   |   |-- 0012-csv-import-and-export-as-first-class-features.md
 |   |   `-- README.md
@@ -614,7 +614,7 @@ czernova-erp/
 
 ![Czernova ERP dashboard](docs/screenshots/hero.svg)
 
-The hero image shows the Czernova ERP dashboard for the fictional demo company, Apex Fabrication Works: KPI cards, trend and mix charts, stock-risk and order summaries, and the grouped module sidebar, all in the black liquid glass theme. The demo-data badge in the top bar is part of the product, not a watermark added for the screenshot.
+The hero image shows the Czernova ERP dashboard for the demo company, Apex Fabrication Works: KPI cards, trend and mix charts, stock-risk and order summaries, and the grouped module sidebar, all in the black liquid glass theme. The demo-data badge in the top bar is part of the product, not a watermark added for the screenshot.
 
 ### 8. Desktop demo walkthrough
 
@@ -624,7 +624,7 @@ The desktop demo asset walks the main operator loop at desktop width: dashboard,
 
 ### 9. Demo company and seed data
 
-The demo company is **Apex Fabrication Works**, a fictional fabricator with two plants, **Derry Plant** and **Nashua Plant**. Seed data is deterministic and fictional: roughly 40 items (raw material, work in progress, and finished goods such as brackets, housings, shafts, motors, fasteners, and sheet metal), 12 suppliers, 14 customers, 24 employees, 10 work centers, 18 work orders, 16 purchase orders, 15 sales orders, multi-level BOMs for 6 finished goods, quality records, about 30 general ledger accounts, about 14 maintenance assets, plus leads and opportunities. Statuses are deliberately varied so every list, filter, and pill can be exercised. Currency is USD. Units of measure are EA, LB, FT, GAL, HR, and BOX. Seed dates are fixed in 2026 so screenshots and tests are reproducible.
+The demo company is **Apex Fabrication Works**, a sample fabricator with two plants, **Derry Plant** and **Nashua Plant**. Seed data is deterministic and sample: roughly 40 items (raw material, work in progress, and finished goods such as brackets, housings, shafts, motors, fasteners, and sheet metal), 12 suppliers, 14 customers, 24 employees, 10 work centers, 18 work orders, 16 purchase orders, 15 sales orders, multi-level BOMs for 6 finished goods, quality records, about 30 general ledger accounts, about 14 maintenance assets, plus leads and opportunities. Statuses are deliberately varied so every list, filter, and pill can be exercised. Currency is USD. Units of measure are EA, LB, FT, GAL, HR, and BOX. Seed dates are fixed in 2026 so screenshots and tests are reproducible.
 
 ### 10. Demo data badge and API offline mode
 
@@ -637,7 +637,7 @@ The frontend talks to the API at `VITE_API_BASE` (default `http://localhost:5080
 | Dashboard hero | `docs/screenshots/hero.svg` |
 | Desktop demo walkthrough | `docs/demo/demo.svg` |
 
-All 19 module screenshots below are real headless captures (1680×1050) of the built app running the seeded fictional demo company, reproducible with `node scripts/capture-screenshots.mjs`. Never publish a screenshot containing real customer, employee, or supplier data.
+All 19 module screenshots below are real headless captures (1680×1050) of the built app running the seeded demo company, reproducible with `node scripts/capture-screenshots.mjs`. Never publish a screenshot containing real customer, employee, or supplier data.
 
 | Module | Screenshot |
 |---|---|
@@ -1147,7 +1147,7 @@ erDiagram
 
 ### 55. Seed data design
 
-Seed data is deterministic, fictional, and labelled. It exists so every screen, chart, filter, and status can be exercised without a customer database. Seed generation uses fixed values and 2026 dates; it never samples real companies or people.
+Seed data is deterministic, sample, and labelled. It exists so every screen, chart, filter, and status can be exercised without a customer database. Seed generation uses fixed values and 2026 dates; it never samples real companies or people.
 
 ### 56. Identifiers, statuses, and audit fields
 
@@ -1404,7 +1404,7 @@ The runbook covers startup order, health verification, common incidents (API dow
 
 ### 97. Demo and simulation labelling
 
-Demo data is fictional and labelled in the UI header, the top-bar badge, screenshots, and this README. Apex Fabrication Works, its plants, people, suppliers, and customers do not exist. KPIs are computed from seed data, never invented.
+This is sample dataset, labelled in the UI header, the top-bar badge, screenshots, and this README. Apex Fabrication Works, its plants, people, suppliers, and customers do not exist. KPIs are computed from seed data, never invented.
 
 ### 98. Certification and regulated production
 

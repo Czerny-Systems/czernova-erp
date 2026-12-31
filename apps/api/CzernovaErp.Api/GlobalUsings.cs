@@ -1,7 +1,7 @@
 // ============================================================================
 // Purpose: Shared using directives so module files stay focused on logic.
 // Product: Czernova ERP by Czerny Systems (https://www.czernysystems.com)
-// Demo/simulation data is fictional and labelled.
+// Demo/simulation data is sample data, labelled.
 // ============================================================================
 
 // ===== Imports =====

@@ -1,5 +1,5 @@
 /**
- * Czernova ERP root component: store provider around the application shell. Demo data is fictional and labelled as such throughout the UI.
+ * Czernova ERP root component: store provider around the application shell. This is sample dataset, labelled as such throughout the UI.
  */
 
 import { AppShell } from './components/layout/AppShell';

@@ -1,5 +1,5 @@
 /**
- * Fictional seed shape and integrity.
+ * Seeded demo dataset shape and integrity.
  */
 import { describe, expect, it } from 'vitest';
 import { cloneDemo, demoData, spcValues } from './index';

@@ -2,7 +2,7 @@
 // Purpose: Composition root for the Czernova ERP API (.NET 8 minimal APIs).
 //          Versioned /api/v1 routes, problem-details errors, rate limiting,
 //          config-driven CORS, security headers, structured logging, Swagger.
-//          Demo mode serves seeded fictional data (Apex Fabrication Works);
+//          Demo mode serves seeded demo data (Apex Fabrication Works);
 //          production requires real OIDC/JWT auth and PostgreSQL (see
 //          Configuration/ProductOptions.cs). No secrets in source/config.
 // Product: Czernova ERP by Czerny Systems (https://www.czernysystems.com)
@@ -50,7 +50,7 @@ builder.Services.AddSwaggerGen(options =>
     {
         Title = $"{product.Name} API",
         Version = "v1",
-        Description = $"Manufacturing ERP API by {product.Company}. Demo data is fictional " +
+        Description = $"Manufacturing ERP API by {product.Company}. Demo data for the sample company " +
                       $"({product.DemoCompany}) and labelled. Not certified for regulated production use.",
         Contact = new OpenApiContact { Name = product.Company, Url = new Uri(product.Website) },
     });
