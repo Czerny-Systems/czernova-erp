@@ -612,7 +612,7 @@ czernova-erp/
 ```
 <!-- TREE:END -->
 
-<p align="right"><a href="#table-of-contents">⬆ Back to top</a></p>
+<p align="center"><a href="#table-of-contents"><img src="docs/assets/back-to-top.svg" alt="⬆ Back to top" width="180"/></a></p>
 
 ## Demo and Screenshots
 
@@ -667,7 +667,7 @@ All 19 module screenshots below are real headless captures (1680×1050) of the b
 | Reports | ![reports](docs/screenshots/reports.svg) |
 | Admin | ![admin](docs/screenshots/admin.svg) |
 
-<p align="right"><a href="#table-of-contents">⬆ Back to top</a></p>
+<p align="center"><a href="#table-of-contents"><img src="docs/assets/back-to-top.svg" alt="⬆ Back to top" width="180"/></a></p>
 
 ## Modules
 
@@ -1004,7 +1004,7 @@ Users, roles, audit log, settings, plants, search, notifications, and approvals.
 
 **Guide.** See [docs/modules/admin.md](docs/modules/admin.md) for the full operator guide, validation rules, and troubleshooting. API routes for this area are documented in [docs/api-reference.md](docs/api-reference.md).
 
-<p align="right"><a href="#table-of-contents">⬆ Back to top</a></p>
+<p align="center"><a href="#table-of-contents"><img src="docs/assets/back-to-top.svg" alt="⬆ Back to top" width="180"/></a></p>
 
 ## Architecture
 
@@ -1065,7 +1065,7 @@ Webhooks for outbound events, CSV import and export per entity, reference data e
 
 Significant decisions are recorded as ADRs in [docs/adr](docs/adr): stack choices, layering, idempotency, problem details, demo fallback, design system, and data ownership. Read them before proposing a structural change.
 
-<p align="right"><a href="#table-of-contents">⬆ Back to top</a></p>
+<p align="center"><a href="#table-of-contents"><img src="docs/assets/back-to-top.svg" alt="⬆ Back to top" width="180"/></a></p>
 
 ## Frontend
 
@@ -1093,7 +1093,7 @@ Server state is fetched per view through the API client; local state holds filte
 
 Desktop-first and dense, because ERP work is comparison work, but every view remains usable at tablet and phone widths: sidebar collapses, tables scroll within their card, and primary actions stay reachable. Mobile-first accessibility rules still apply to touch targets and focus order.
 
-<p align="right"><a href="#table-of-contents">⬆ Back to top</a></p>
+<p align="center"><a href="#table-of-contents"><img src="docs/assets/back-to-top.svg" alt="⬆ Back to top" width="180"/></a></p>
 
 ## Backend
 
@@ -1121,7 +1121,7 @@ Options bind from environment and `appsettings` files. `ProductOptions` carries 
 
 MRP runs, report runs, webhook delivery, and notification generation are modelled as explicit operations with visible status, so a failed run is a record you can inspect, not a log line you hope exists. Scheduling beyond on-demand runs is a deployment concern documented in the runbook.
 
-<p align="right"><a href="#table-of-contents">⬆ Back to top</a></p>
+<p align="center"><a href="#table-of-contents"><img src="docs/assets/back-to-top.svg" alt="⬆ Back to top" width="180"/></a></p>
 
 ## Data
 
@@ -1173,7 +1173,7 @@ Records carry stable ids, human-readable numbers where operators need them (work
 
 CSV export is available per entity and per report. Import validates before applying and reports row-level errors. Your data is yours: export is a first-class feature, not a support ticket. See [docs/import-export.md](docs/import-export.md).
 
-<p align="right"><a href="#table-of-contents">⬆ Back to top</a></p>
+<p align="center"><a href="#table-of-contents"><img src="docs/assets/back-to-top.svg" alt="⬆ Back to top" width="180"/></a></p>
 
 ## API
 
@@ -1226,7 +1226,7 @@ The table below summarises route groups. Every individual route, method, and pur
 | Reference | `/reference/uom`, `/reference/currencies`, `/reference/tax-codes` | Reference data |
 
 
-<p align="right"><a href="#table-of-contents">⬆ Back to top</a></p>
+<p align="center"><a href="#table-of-contents"><img src="docs/assets/back-to-top.svg" alt="⬆ Back to top" width="180"/></a></p>
 
 ## Design
 
@@ -1246,7 +1246,7 @@ One status vocabulary across modules, rendered as pills. Colour means state, nev
 
 Forms validate inline and summarise server field errors. Tables sort, filter, and paginate with sticky headers. Charts (line, bar, donut, Gantt, SPC control) label axes and units, and every chart number traces to a record list.
 
-<p align="right"><a href="#table-of-contents">⬆ Back to top</a></p>
+<p align="center"><a href="#table-of-contents"><img src="docs/assets/back-to-top.svg" alt="⬆ Back to top" width="180"/></a></p>
 
 ## Getting Started
 
@@ -1305,7 +1305,7 @@ docker compose down
 
 Start on the dashboard, note the demo badge, open Inventory and sort by available stock, run MRP and read the shortages, open a released work order, check the shop-floor OEE view, raise nothing, change nothing you cannot explain, then read the finance AP/AR aging. That loop touches every layer of the system.
 
-<p align="right"><a href="#table-of-contents">⬆ Back to top</a></p>
+<p align="center"><a href="#table-of-contents"><img src="docs/assets/back-to-top.svg" alt="⬆ Back to top" width="180"/></a></p>
 
 ## Configuration
 
@@ -1336,7 +1336,7 @@ Port, connection strings, demo-mode flags, and `ProductOptions` bind from enviro
 
 Frontend dev 5173, API 5080, Docker web 8082. API base path `/api/v1`. Health at `GET /api/v1/health`.
 
-<p align="right"><a href="#table-of-contents">⬆ Back to top</a></p>
+<p align="center"><a href="#table-of-contents"><img src="docs/assets/back-to-top.svg" alt="⬆ Back to top" width="180"/></a></p>
 
 ## Testing
 
@@ -1356,7 +1356,7 @@ xUnit tests in `CzernovaErp.Api.Tests` cover services, validation, and endpoint 
 
 Click every primary action in the changed module, follow outward links, verify error states by stopping the API, confirm the demo badge appears, and check keyboard-only completion of one create flow. Record what you verified and what you did not.
 
-<p align="right"><a href="#table-of-contents">⬆ Back to top</a></p>
+<p align="center"><a href="#table-of-contents"><img src="docs/assets/back-to-top.svg" alt="⬆ Back to top" width="180"/></a></p>
 
 ## Deployment
 
@@ -1376,7 +1376,7 @@ Terminate TLS at the proxy, forward `/api/` to the API service, serve the consol
 
 Tests green, migrations reviewed, seed/demo mode off for production, secrets rotated from any shared defaults, backups verified by a restore, audit log reviewed after first login, and the honesty notes re-read before anyone calls it production.
 
-<p align="right"><a href="#table-of-contents">⬆ Back to top</a></p>
+<p align="center"><a href="#table-of-contents"><img src="docs/assets/back-to-top.svg" alt="⬆ Back to top" width="180"/></a></p>
 
 ## Releases and Packages
 
@@ -1425,7 +1425,7 @@ Two workflow files ship in this repository: `.github/workflows/release.yml` (fro
 
 Honest activation note: the source snapshot tooling used to publish this repository cannot write `.github/workflows/*` files (the GitHub App behind it does not hold the workflows permission), so the workflow files may not be present on GitHub yet even though they are in the source tree. Until a maintainer with workflow permission commits them (or uploads them through the GitHub web editor), releases and packages are published manually following `RELEASE-v1.0.0.md`; no automation is claimed to be running before that step is verified on GitHub. The same applies to the `v1.0.0` tag and GitHub release itself, which are created from the releases page linked above.
 
-<p align="right"><a href="#table-of-contents">⬆ Back to top</a></p>
+<p align="center"><a href="#table-of-contents"><img src="docs/assets/back-to-top.svg" alt="⬆ Back to top" width="180"/></a></p>
 
 ## Security
 
@@ -1445,7 +1445,7 @@ The API validates types, ranges, references, and status transitions; the fronten
 
 Roles grant the minimum module actions a job needs. Approvals record decider, decision, and reason. The audit log is append-only from the application's perspective and reviewable in the admin module.
 
-<p align="right"><a href="#table-of-contents">⬆ Back to top</a></p>
+<p align="center"><a href="#table-of-contents"><img src="docs/assets/back-to-top.svg" alt="⬆ Back to top" width="180"/></a></p>
 
 ## Accessibility
 
@@ -1457,7 +1457,7 @@ Keyboard-complete core workflows, visible focus, labelled controls, sufficient c
 
 Ctrl+K command palette, logical tab order, focus trapped in modals and returned on close, skip-to-content where the layout needs it, and no keyboard traps in tables or charts.
 
-<p align="right"><a href="#table-of-contents">⬆ Back to top</a></p>
+<p align="center"><a href="#table-of-contents"><img src="docs/assets/back-to-top.svg" alt="⬆ Back to top" width="180"/></a></p>
 
 ## Performance
 
@@ -1469,7 +1469,7 @@ Targets, not measurements: dashboard first meaningful paint under 2 seconds on a
 
 Paginate lists, avoid N+1 queries in services, index foreign keys and status columns, cache reference data, keep chart payloads aggregated server-side, and measure before optimising.
 
-<p align="right"><a href="#table-of-contents">⬆ Back to top</a></p>
+<p align="center"><a href="#table-of-contents"><img src="docs/assets/back-to-top.svg" alt="⬆ Back to top" width="180"/></a></p>
 
 ## Operations
 
@@ -1485,7 +1485,7 @@ Back up the database on a schedule, test restores, and keep exports of critical 
 
 The runbook covers startup order, health verification, common incidents (API down, demo badge unexpectedly on, webhook failures, MRP run failure, locked approvals), and escalation. See [docs/operations-runbook.md](docs/operations-runbook.md).
 
-<p align="right"><a href="#table-of-contents">⬆ Back to top</a></p>
+<p align="center"><a href="#table-of-contents"><img src="docs/assets/back-to-top.svg" alt="⬆ Back to top" width="180"/></a></p>
 
 ## Honesty and Scope
 
@@ -1501,7 +1501,7 @@ Czernova ERP is not certified for regulated production environments (for example
 
 **Compile status, plainly:** the frontend is built and tested (177/177 Vitest tests passing, production build clean). The C# API was authored in an environment without a .NET SDK, so it is complete and inspection-checked but **not yet compiled**; `dotnet build` and `dotnet test` on a machine with .NET 8 are the verdict before any production claim. The frontend demo fallback is a demonstration aid, not an offline-first sync engine. Authentication and role enforcement must be completed and verified for any real deployment. Performance figures are targets until measured.
 
-<p align="right"><a href="#table-of-contents">⬆ Back to top</a></p>
+<p align="center"><a href="#table-of-contents"><img src="docs/assets/back-to-top.svg" alt="⬆ Back to top" width="180"/></a></p>
 
 ## Roadmap
 
@@ -1509,7 +1509,7 @@ Czernova ERP is not certified for regulated production environments (for example
 
 See [docs/roadmap.md](docs/roadmap.md). Near-term themes: compile-and-test hardening of the API, real authentication and RBAC enforcement, PostgreSQL persistence with migrations, deeper MRP and capacity logic, barcode-friendly warehouse flows, and measured performance baselines. Roadmap items are intentions, not commitments or dates promised to customers, because there are no customers yet.
 
-<p align="right"><a href="#table-of-contents">⬆ Back to top</a></p>
+<p align="center"><a href="#table-of-contents"><img src="docs/assets/back-to-top.svg" alt="⬆ Back to top" width="180"/></a></p>
 
 ## Contributing
 
@@ -1517,7 +1517,7 @@ See [docs/roadmap.md](docs/roadmap.md). Near-term themes: compile-and-test harde
 
 See [docs/contributing.md](docs/contributing.md). In short: open an issue first for structural changes, keep one source of truth per fact, add tests with behaviour changes, never commit secrets or real company data, and keep documentation honest. Use the issue and pull request templates in `.github/`.
 
-<p align="right"><a href="#table-of-contents">⬆ Back to top</a></p>
+<p align="center"><a href="#table-of-contents"><img src="docs/assets/back-to-top.svg" alt="⬆ Back to top" width="180"/></a></p>
 
 ## License and About
 
@@ -1533,4 +1533,4 @@ Czernova ERP is built by [Czerny Systems](https://www.czernysystems.com), a soft
 
 Built by [Czerny Systems](https://www.czernysystems.com). Canonical link: https://www.czernysystems.com
 
-<p align="right"><a href="#table-of-contents">⬆ Back to top</a></p>
+<p align="center"><a href="#table-of-contents"><img src="docs/assets/back-to-top.svg" alt="⬆ Back to top" width="180"/></a></p>
